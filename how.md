@@ -1,3 +1,4 @@
+.:en
 ## How does this place work?
 
 We believe, that technologies that we use, should be made understandable to people.You came here to learn.
@@ -10,3 +11,8 @@ Request your organization to become a member. An organization can become a membe
 
 ## Why to be part of Infinity Family?
 As part of the Infinity Family, your company will be able to invest into the projects on Infinity, and take part in shaping the world's future.
+
+.:cn:
+## 这个地方如何操作？
+我们觉得我们应该让大家理解我们用的技术。你来这里学习！
+
