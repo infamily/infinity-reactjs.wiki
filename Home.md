@@ -1,3 +1,19 @@
-.:en:Home.:cn:首页.:lt:Pradžia.:ru:Заглавная
- - [/what](what) .:en:What?.:cn:什么.:lt:Kas?.:ru:Что?
- - [/how](how).:en:How?.:cn:怎么.:lt:Kaip?.:ru:Как?
+.:en
+- Home
+- [/what](What?)
+- [/how](How?)
+
+.:cn
+- 首页
+- [/what](什么)
+- [/how](怎么)
+
+.:lt
+- Pradžia
+- [/what](Kas?)
+- [/how](Kaip?)
+
+.:ru
+- Заглавная
+- [/what](Что?)
+- [/how](Как?)
